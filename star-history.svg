@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="360" viewBox="0 0 880 360" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect width="880" height="360" fill="transparent"/>
+  <text x="64" y="32" font-size="20" font-weight="600" fill="#334155">wigolo — GitHub stars over time</text>
+  <text x="848" y="30" text-anchor="end" font-size="26" font-weight="700" fill="#7c3aed">4605 ★</text>
+  <text x="848" y="48" text-anchor="end" font-size="13" fill="#334155" opacity="0.7">updated 2026-08-20</text>
+  <line x1="64" y1="316.0" x2="848.0" y2="316.0" stroke="#e2e8f0" stroke-width="1"/><text x="54" y="320.0" text-anchor="end" font-size="14" fill="#334155">0</text>
+  <line x1="64" y1="251.0" x2="848.0" y2="251.0" stroke="#e2e8f0" stroke-width="1"/><text x="54" y="255.0" text-anchor="end" font-size="14" fill="#334155">1250</text>
+  <line x1="64" y1="186.0" x2="848.0" y2="186.0" stroke="#e2e8f0" stroke-width="1"/><text x="54" y="190.0" text-anchor="end" font-size="14" fill="#334155">2500</text>
+  <line x1="64" y1="121.0" x2="848.0" y2="121.0" stroke="#e2e8f0" stroke-width="1"/><text x="54" y="125.0" text-anchor="end" font-size="14" fill="#334155">3750</text>
+  <line x1="64" y1="56.0" x2="848.0" y2="56.0" stroke="#e2e8f0" stroke-width="1"/><text x="54" y="60.0" text-anchor="end" font-size="14" fill="#334155">5000</text>
+  <path d="M64.0 315.9 L79.6 315.7 L188.8 315.7 L204.4 315.6 L220.1 315.4 L235.7 314.2 L251.3 311.7 L266.9 311.1 L282.5 310.4 L298.1 293.4 L313.7 272.3 L329.3 254.0 L344.9 224.5 L360.5 186.6 L376.1 155.1 L391.7 139.3 L407.3 135.0 L422.9 132.3 L438.5 129.9 L454.1 128.1 L469.7 123.3 L485.3 119.6 L500.9 118.2 L516.6 110.3 L532.2 107.8 L547.8 106.6 L563.4 105.6 L579.0 102.8 L594.6 101.3 L610.2 93.7 L625.8 90.1 L641.4 88.6 L657.0 87.0 L672.6 86.0 L688.2 84.1 L703.8 82.9 L719.4 82.2 L735.0 81.2 L750.6 80.2 L766.2 79.6 L781.8 79.1 L797.4 78.2 L813.1 77.4 L828.7 76.7 L844.3 76.5 L848.0 76.5 L848.0 316.0 L64.0 316.0 Z" fill="#7c3aed" fill-opacity="0.12" stroke="none"/>
+  <path d="M64.0 315.9 L79.6 315.7 L188.8 315.7 L204.4 315.6 L220.1 315.4 L235.7 314.2 L251.3 311.7 L266.9 311.1 L282.5 310.4 L298.1 293.4 L313.7 272.3 L329.3 254.0 L344.9 224.5 L360.5 186.6 L376.1 155.1 L391.7 139.3 L407.3 135.0 L422.9 132.3 L438.5 129.9 L454.1 128.1 L469.7 123.3 L485.3 119.6 L500.9 118.2 L516.6 110.3 L532.2 107.8 L547.8 106.6 L563.4 105.6 L579.0 102.8 L594.6 101.3 L610.2 93.7 L625.8 90.1 L641.4 88.6 L657.0 87.0 L672.6 86.0 L688.2 84.1 L703.8 82.9 L719.4 82.2 L735.0 81.2 L750.6 80.2 L766.2 79.6 L781.8 79.1 L797.4 78.2 L813.1 77.4 L828.7 76.7 L844.3 76.5 L848.0 76.5" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="64" y="344" text-anchor="start" font-size="14" fill="#334155">2026-07-01</text>
+  <text x="848" y="344" text-anchor="end" font-size="14" fill="#334155">2026-08-20</text>
+</svg>
